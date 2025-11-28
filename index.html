@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Admin - Data Mahasiswa</title>
+  <link rel="stylesheet" href="/bootstrap-5.3.8-dist/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+  
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <div class="d-flex" id="wrapper">
+
+    <div id="sidebar" class="bg-primary text-white p-3 sidebar-closed">
+      <h4 class="mb-4">Admin Dashboard</h4>
+      <ul class="nav flex-column">
+        <li class="nav-item mb-2">
+          <a class="nav-link text-white active">Mahasiswa</a>
+        </li>
+      </ul>
+    </div>
+
+    <div class="flex-grow-1">
+      <nav class="navbar navbar-light bg-light px-3 d-flex justify-content-between">
+        <h5 class="m-0">Data Mahasiswa</h5>
+
+      
+        <button id="toggleSidebar" class="btn btn-outline-primary">
+          ☰
+        </button>
+      </nav>
+
+      <div class="container mt-3">
+        <div class="d-flex justify-content-between mb-3 flex-wrap gap-2">
+          <input type="text" id="search" placeholder="Cari nama atau NIM..." class="form-control w-auto">
+          <button id="addBtn" type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal"> + Tambah</button>
+        </div>
+
+        <div class="table-responsive">
+          <table class="table table-bordered table-hover" id="dataTable">
+            <thead class="table-primary">
+              <tr>
+                <th>No</th>
+                <th>NIM</th>
+                <th>Nama</th>
+                <th>Prodi</th>
+                <th>Email</th>
+                <th>Aksi</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+ <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Modal title</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+
+        <div class="modal-body">
+          <form id="form">
+            <input type="hidden" id="id">
+
+            <label class="form-label">NIM</label>
+            <input id="nim" class="form-control" required>
+
+            <label class="form-label mt-2">Nama</label>
+            <input id="nama" class="form-control" required>
+
+            <label class="form-label mt-2">Prodi</label>
+            <input id="prodi" class="form-control" required>
+
+            <label class="form-label mt-2">Email</label>
+            <input id="email" class="form-control" type="email" required>
+          </form>
+          
+        </div>
+
+        <div class="modal-footer">
+          <button class="btn btn-secondary" data-bs-dismiss="modal">Batal</button>
+          <button id="saveBtn" class="btn btn-primary">Simpan</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/bootstrap-5.3.8-dist/bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+
+  <script src="script.js"></script>
+</body>
+</html>

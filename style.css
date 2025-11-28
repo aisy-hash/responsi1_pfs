@@ -1,0 +1,36 @@
+/* Sidebar posisi kiri & slide */
+#sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 250px;
+  height: 100vh;
+  transition: transform 0.3s ease;
+  z-index: 1000;
+}
+
+/* Sidebar tertutup */
+.sidebar-closed {
+  transform: translateX(-250px);
+}
+
+/* Agar konten utama tidak tertutup */
+#wrapper {
+  padding-left: 0;
+}
+
+/* Overlay (opsional jika mau ditambahkan) */
+#sidebarOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background: rgba(0,0,0,0.4);
+  display: none;
+  z-index: 900;
+}
+
+.overlay-show {
+  display: block;
+}
